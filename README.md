@@ -1,1 +1,3 @@
-# mon-premier-projet
+# Mon premier projet
+
+Bonjour ! Je découvre GitHub 🚀
